@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>آواکاو | Avakav</title>
+  <meta name="description" content="Review a fictional Persian support call, jump to the exact words behind each mark, and try a different verdict.">
+  <link rel="icon" href="./mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./call.js"></script>
+  <script defer src="./review.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="./mark.svg" alt="" width="39" height="39"><strong id="brand"></strong><span id="desk"></span></div>
+    <button id="language" dir="auto"></button>
+  </header>
+  <main>
+    <div class="heading">
+      <div><div class="eyebrow" id="kind"></div><h1 id="title"></h1></div>
+      <span class="tag" id="tag"></span>
+    </div>
+    <section class="player">
+      <audio id="audio" src="./call.mp3" preload="auto"></audio>
+      <button id="play"><svg viewBox="0 0 24 24" width="23" height="23" fill="currentColor"><path d="M6 3v18l15-9Z"/></svg></button>
+      <bdi id="time">00:00</bdi>
+      <div class="track">
+        <div id="wave"></div>
+        <input type="range" id="seek" min="0" step="0.01" value="0">
+      </div>
+      <bdi id="length"></bdi>
+      <button id="speed">1×</button>
+    </section>
+    <p id="error" role="status" hidden></p>
+    <div class="panels">
+      <section class="card conversation">
+        <div class="card-head"><h2 id="talk"></h2><span id="tap"></span></div>
+        <div id="lines"></div>
+      </section>
+      <section class="card assessment">
+        <div class="card-head"><h2 id="review"></h2><button id="reset"></button></div>
+        <div class="result" aria-live="polite">
+          <div id="meter"><strong id="score"></strong></div>
+          <div><strong id="result"></strong><div id="coverage"></div></div>
+        </div>
+        <div id="checks"></div>
+        <div class="hint"><strong id="tip"></strong> <span id="detail"></span></div>
+      </section>
+    </div>
+    <footer><span id="note"></span><a href="https://github.com/masoud1369-commits/avakav" dir="ltr">GitHub ↗</a></footer>
+  </main>
+</body>
+</html>
